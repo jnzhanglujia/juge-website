@@ -1,37 +1,60 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-  <meta charset="utf-8">
+  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>地址 · 济南聚格信息技术有限公司</title>
   <meta name="description" content="济南聚格信息技术有限公司地址：山东省济南市历下区山大路228号齐鲁软件大厦B座208室。">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="wrap">
-    <header>
-      <nav aria-label="栏目">
-        <a href="index.html">公司介绍</a>
+  <a class="skip-link" href="#content">跳到正文</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">济南聚格信息技术有限公司</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="siteNav">菜单</button>
+      <nav class="site-nav" id="siteNav" aria-label="主导航">
+        <a href="index.html">首页</a>
+        <a href="about.html">公司介绍</a>
         <a href="services.html">服务</a>
         <a href="address.html" aria-current="page">地址</a>
         <a href="faq.html">常见问题</a>
       </nav>
+    </div>
+  </header>
+
+  <main id="content" class="page-main">
+    <header class="page-hero">
+      <div class="page-hero-inner">
+        <h1 class="page-title">地址</h1>
+        <p class="lead">本页只公布已确认的地址。</p>
+      </div>
     </header>
-    <main>
-      <article>
-        <h1>地址</h1>
-        <p>本页只公布已确认的地址。</p>
-        <address>
-          <p><strong>济南聚格信息技术有限公司</strong></p>
-          <p>山东省济南市历下区山大路228号齐鲁软件大厦B座208室</p>
+
+    <div class="page-body">
+      <section class="block address-panel">
+        <address class="address-block">
+          <div class="company">济南聚格信息技术有限公司</div>
+          <div class="addr-line">山东省济南市历下区山大路228号齐鲁软件大厦B座208室</div>
         </address>
-      </article>
-    </main>
-    <footer>
-      <p>济南聚格信息技术有限公司</p>
-      <p>地址：山东省济南市历下区山大路228号齐鲁软件大厦B座208室</p>
-      <p>域名 jugeyun.com、jugeyun.cn 已注册，尚未解析到本主机，现在还不能作为本公司官网打开。</p>
-    </footer>
-  </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">济南聚格信息技术有限公司</div>
+      <address>地址：山东省济南市历下区山大路228号齐鲁软件大厦B座208室</address>
+      <p class="footer-domain-note">本站已可通过 https://jugeyun.cn 和 https://www.jugeyun.cn 打开；jugeyun.com 尚未作为本公司官网打开。</p>
+      <p class="beian" id="beian"></p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
 </body>
 </html>

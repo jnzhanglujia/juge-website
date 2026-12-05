@@ -1,74 +1,122 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-  <meta charset="utf-8">
+  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>六项服务 · 济南聚格信息技术有限公司</title>
   <meta name="description" content="济南聚格信息技术有限公司的六项服务：定制软件开发，人工智能应用开发与落地，生成式引擎优化（GEO），智能体评测与验收，信息系统集成与运维，企业信息化与办公设备服务。">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="wrap">
-    <header>
-      <nav aria-label="栏目">
-        <a href="index.html">公司介绍</a>
+  <a class="skip-link" href="#content">跳到正文</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">济南聚格信息技术有限公司</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="siteNav">菜单</button>
+      <nav class="site-nav" id="siteNav" aria-label="主导航">
+        <a href="index.html">首页</a>
+        <a href="about.html">公司介绍</a>
         <a href="services.html" aria-current="page">服务</a>
         <a href="address.html">地址</a>
         <a href="faq.html">常见问题</a>
       </nav>
+    </div>
+  </header>
+
+  <main id="content" class="page-main">
+    <header class="page-hero">
+      <div class="page-hero-inner">
+        <h1 class="page-title">六项服务</h1>
+        <p class="lead">以下为对外公开的六项服务。人工智能应用开发与落地、生成式引擎优化（GEO）、智能体评测与验收均写为转型开展中，不以已有大量案例对外宣传。</p>
+      </div>
     </header>
-    <main>
-      <h1>六项服务</h1>
-      <p>以下为对外公开的六项服务。人工智能应用开发与落地、生成式引擎优化（GEO）、智能体评测与验收均写为转型开展中，不以已有大量案例对外宣传。</p>
 
-      <article>
-        <h2>定制软件开发</h2>
-        <p>面向客户需求提供定制软件开发。软件开发是本公司高新技术企业申报主营。</p>
-        <p class="status">当前状态：已有业务。</p>
-      </article>
+    <div class="page-body">
+      <ol class="service-list">
+        <li class="service-block" id="software">
+          <span class="idx">01</span>
+          <div class="service-body">
+            <span class="section-label">定制软件开发</span>
+            <h2>定制软件开发</h2>
+            <p>面向客户需求提供定制软件开发。软件开发是本公司高新技术企业申报主营。</p>
+            <p>当前状态：<span class="status">已有业务</span>。</p>
+          </div>
+        </li>
 
-      <article>
-        <h2>人工智能应用开发与落地</h2>
-        <p>含大模型应用与企业智能体的应用开发与落地。此项指应用层开发，不是训练或对外提供基础大模型。</p>
-        <p>服务区域面向全国。</p>
-        <p class="status">当前状态：转型开展中。不以已有大量案例对外宣传。</p>
-      </article>
+        <li class="service-block" id="ai">
+          <span class="idx">02</span>
+          <div class="service-body">
+            <span class="section-label">人工智能应用开发与落地</span>
+            <h2>人工智能应用开发与落地</h2>
+            <p>含大模型应用与企业智能体的应用开发与落地。此项指应用层开发，不是训练或对外提供基础大模型。</p>
+            <p>服务区域面向全国。</p>
+            <p>当前状态：<span class="status">转型开展中</span>。不以已有大量案例对外宣传。</p>
+          </div>
+        </li>
 
-      <article>
-        <h2>生成式引擎优化（GEO）服务</h2>
-        <p>帮助客户把真实、可核实的单位与产品资料，做成可被检索、可被引用的公开内容，并用固定问题复测可见度变化。服务内容包括：可见度诊断、页面与内容优化、固定问题复测。</p>
-        <p>不保证在各生成式引擎或人工智能助手中获得排名，也不保证一定被推荐。</p>
-        <p>服务区域面向全国。</p>
-        <p class="status">当前状态：转型开展中，正在用自有主体跑通流程。</p>
-      </article>
+        <li class="service-block" id="geo">
+          <span class="idx">03</span>
+          <div class="service-body">
+            <span class="section-label">生成式引擎优化（GEO）服务</span>
+            <h2>生成式引擎优化（GEO）服务</h2>
+            <p>帮助客户把真实、可核实的单位与产品资料，做成可被检索、可被引用的公开内容，并用固定问题复测可见度变化。服务内容包括：可见度诊断、页面与内容优化、固定问题复测。</p>
+            <p>不保证在各生成式引擎或人工智能助手中获得排名，也不保证一定被推荐。</p>
+            <p>服务区域面向全国。</p>
+            <p>当前状态：<span class="status">转型开展中</span>，正在用自有主体跑通流程。</p>
+          </div>
+        </li>
 
-      <article>
-        <h2>智能体评测与验收</h2>
-        <p>提供智能体上线前的效果评测、版本对比与验收报告。</p>
-        <p>本公司不是质量检验机构，不宣称具备质量检验许可，也不以「智能体检测机构」对外称谓。</p>
-        <p>服务区域面向全国。</p>
-        <p class="status">当前状态：转型开展中。</p>
-      </article>
+        <li class="service-block" id="eval">
+          <span class="idx">04</span>
+          <div class="service-body">
+            <span class="section-label">智能体评测与验收</span>
+            <h2>智能体评测与验收</h2>
+            <p>提供智能体上线前的效果评测、版本对比与验收报告。</p>
+            <p>本公司不是质量检验机构，不宣称具备质量检验许可，也不以「智能体检测机构」对外称谓。</p>
+            <p>服务区域面向全国。</p>
+            <p>当前状态：<span class="status">转型开展中</span>。</p>
+          </div>
+        </li>
 
-      <article>
-        <h2>信息系统集成与运维</h2>
-        <p>与软件开发、既有系统对接配套的信息系统集成与运维。</p>
-        <p>需要到场的服务以济南及周边为主。</p>
-        <p class="status">当前状态：已有能力。</p>
-      </article>
+        <li class="service-block" id="integration">
+          <span class="idx">05</span>
+          <div class="service-body">
+            <span class="section-label">信息系统集成与运维</span>
+            <h2>信息系统集成与运维</h2>
+            <p>与软件开发、既有系统对接配套的信息系统集成与运维。</p>
+            <p>需要到场的服务以济南及周边为主。</p>
+            <p>当前状态：<span class="status">已有能力</span>。</p>
+          </div>
+        </li>
 
-      <article>
-        <h2>企业信息化与办公设备服务</h2>
-        <p>提供企业信息化与办公设备相关服务。本项保留为传统业务，不作为公司主标题。</p>
-        <p>需要到场的服务以济南及周边为主。</p>
-        <p class="status">当前状态：已有业务。</p>
-      </article>
-    </main>
-    <footer>
-      <p>济南聚格信息技术有限公司</p>
-      <p>地址：山东省济南市历下区山大路228号齐鲁软件大厦B座208室</p>
-      <p>域名 jugeyun.com、jugeyun.cn 已注册，尚未解析到本主机，现在还不能作为本公司官网打开。</p>
-    </footer>
-  </div>
+        <li class="service-block" id="office">
+          <span class="idx">06</span>
+          <div class="service-body">
+            <span class="section-label">企业信息化与办公设备服务</span>
+            <h2>企业信息化与办公设备服务</h2>
+            <p>提供企业信息化与办公设备相关服务。本项保留为传统业务，不作为公司主标题。</p>
+            <p>需要到场的服务以济南及周边为主。</p>
+            <p>当前状态：<span class="status">已有业务</span>。</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">济南聚格信息技术有限公司</div>
+      <address>地址：山东省济南市历下区山大路228号齐鲁软件大厦B座208室</address>
+      <p class="footer-domain-note">本站已可通过 https://jugeyun.cn 和 https://www.jugeyun.cn 打开；jugeyun.com 尚未作为本公司官网打开。</p>
+      <p class="beian" id="beian"></p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
 </body>
 </html>
