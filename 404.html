@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found · 页面不存在 · Jinan Juge Information Technology Co., Ltd.</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#f3f5f7">
+  <script>
+    (function () {
+      var lang = "en";
+      try {
+        var q = new URLSearchParams(location.search).get("lang");
+        var saved = localStorage.getItem("juge-lang");
+        if (q === "zh" || q === "en") lang = q;
+        else if (saved === "zh" || saved === "en") lang = saved;
+      } catch (e) {}
+      document.documentElement.lang = lang === "zh" ? "zh-CN" : "en";
+      document.documentElement.setAttribute("data-lang", lang);
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content"><span class="lang-en">Skip to content</span><span class="lang-zh" lang="zh-CN">跳到正文</span></a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-mark" src="favicon.svg" alt="" width="32" height="32">
+        <span class="brand-text">
+          <span class="brand-name lang-en">Jinan Juge</span>
+          <span class="brand-name lang-zh" lang="zh-CN">济南聚格</span>
+          <span class="brand-sub lang-en">Information Technology</span>
+          <span class="brand-sub lang-zh" lang="zh-CN">信息技术</span>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+        <span class="lang-en">Menu</span><span class="lang-zh" lang="zh-CN">菜单</span>
+      </button>
+      <nav class="site-nav" id="site-nav" data-nav aria-label="Primary">
+        <a href="index.html"><span class="lang-en">Home</span><span class="lang-zh" lang="zh-CN">首页</span></a>
+        <a href="about.html"><span class="lang-en">About</span><span class="lang-zh" lang="zh-CN">公司介绍</span></a>
+        <a href="services.html"><span class="lang-en">Services</span><span class="lang-zh" lang="zh-CN">服务</span></a>
+        <a href="address.html"><span class="lang-en">Address</span><span class="lang-zh" lang="zh-CN">地址</span></a>
+        <a href="faq.html"><span class="lang-en">FAQ</span><span class="lang-zh" lang="zh-CN">常见问题</span></a>
+      </nav>
+      <div class="lang-switch" role="group" data-lang-switch aria-label="Language">
+        <button type="button" data-set-lang="en">EN</button>
+        <button type="button" data-set-lang="zh" lang="zh-CN">中文</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="content" tabindex="-1">
+    <div class="shell">
+      <header class="page-hero">
+        <p class="eyebrow">404</p>
+        <h1 class="page-title"><span class="lang-en">Page not found</span><span class="lang-zh" lang="zh-CN">页面不存在</span></h1>
+        <p class="lede lang-en">This address is not a page on the international preview.</p>
+        <p class="lede lang-zh" lang="zh-CN">这个地址不是本国际预览站点上的页面。</p>
+        <div class="hero-actions">
+          <a class="button" href="index.html"><span class="lang-en">Back to home</span><span class="lang-zh" lang="zh-CN">返回首页</span></a>
+        </div>
+      </header>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-grid">
+      <div class="footer-name">
+        <strong class="legal-name" lang="en">Jinan Juge Information Technology Co., Ltd.</strong>
+        <strong class="legal-name legal-zh" lang="zh-CN" translate="no">济南聚格信息技术有限公司</strong>
+      </div>
+      <nav class="footer-nav" data-footer-nav aria-label="Footer">
+        <a href="index.html"><span class="lang-en">Home</span><span class="lang-zh" lang="zh-CN">首页</span></a>
+        <a href="about.html"><span class="lang-en">About</span><span class="lang-zh" lang="zh-CN">公司介绍</span></a>
+        <a href="services.html"><span class="lang-en">Services</span><span class="lang-zh" lang="zh-CN">服务</span></a>
+        <a href="address.html"><span class="lang-en">Address</span><span class="lang-zh" lang="zh-CN">地址</span></a>
+        <a href="faq.html"><span class="lang-en">FAQ</span><span class="lang-zh" lang="zh-CN">常见问题</span></a>
+      </nav>
+      <div class="footer-meta">
+        <p class="lang-en">jugeyun.com is not open as this company's website.</p>
+        <p class="lang-zh" lang="zh-CN" translate="no">jugeyun.com 尚未作为本公司官网打开。</p>
+      </div>
+    </div>
+  </footer>
+  <script src="site.js"></script>
+</body>
+</html>
